@@ -10,6 +10,7 @@ I am a Ph.D. student at **Xi'an Jiaotong University (XJTU)** and **Shanghai Inno
 
 ## News
 
+* **2026-11-27** – **Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch** is available as an **arXiv preprint**. (Co-author) [[Link]](https://arxiv.org/abs/2611.37869)
 * **2026-08** – **AICCL: Pushing the Quality-Scalability-Flexibility Frontier in Collective Communication via Learning** accepted to **NSDI '27**. Acceptance: 66/355 (18.6%). (Co-author)
 * **2026-08-20** – **Robust Capacity Planning of Hydrogen-Based Remote Microgrids with a Co-Optimized Daily Service Window** published in **Applied Energy**. (First author) [[Publisher]](https://doi.org/10.1016/j.apenergy.2026.128686) [[Free access until Oct. 9, 2026]](https://authors.elsevier.com/c/1ne8e15eifJkdn)
 * **2026-08** – **Avoid Routing Polarization for OCS-based GPU Clusters** published online in the **Journal of Optical Communications and Networking (JOCN)**. (Co-author)
@@ -33,12 +34,13 @@ I am a Ph.D. student at **Xi'an Jiaotong University (XJTU)** and **Shanghai Inno
 
 ### Networking & AI Infrastructure
 
-1. Ximeng Liu, **Yingming Mao**, Zhuoran Liu, Jinhui Ren, Shuyao Qi, Xinchi Han, Siyuan Feng, Peirui Cao, Yatao Li, Shizhen Zhao, and Xinbing Wang. "**AICCL: Pushing the Quality-Scalability-Flexibility Frontier in Collective Communication via Learning.**" *Accepted by NSDI '27*, 2026.
-2. Xinchi Han, Weihao Jiang, **Yingming Mao**, Yike Liu, Zhuoran Liu, Yongxi Lv, Peirui Cao, Zhuotao Liu, Ximeng Liu, Xinbing Wang, Changbo Wu, Zihan Zhu, Dongchao Wu, Jian Yang, Zhanbang Zhang, Yuansen Chen, and Shizhen Zhao. "**Avoid Routing Polarization for OCS-based GPU Clusters.**" *Journal of Optical Communications and Networking*, 2026. [[Preprint]](https://arxiv.org/abs/2603.28168)
-3. **Yingming Mao**, Ximeng Liu, Jingyi Cheng, Xiyuan Liu, Jiashuai Liu, Yike Liu, Zhen Yao, Yuzhou Zhou, Siyuan Feng, Qiaozhu Zhai, and Shizhen Zhao. "**NeuroRisk: Physics-Informed Neural Optimization for Risk-Aware Traffic Engineering.**" *arXiv preprint arXiv:2605.12862*, 2026. [[Link]](https://arxiv.org/abs/2605.12862)
-4. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Zhen Yao, Xia Zhu, and Yuzhou Zhou. "**A Fast Solver-Free Algorithm for Traffic Engineering in Large-Scale Data Center Network.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/mao)
-5. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Xinchi Han, Fafan Li, Shizhen Zhao, Yuzhou Zhou, Zhen Yao, and Xia Zhu. "**ATRO: A Fast Algorithm for Topology Engineering of Reconfigurable Datacenter Networks.**" *Accepted by INFOCOM '26*, 2025. [[Preprint]](https://arxiv.org/abs/2507.13717)
-6. Ximeng Liu, Zhuoran Liu, **Yingming Mao**, Yatao Li, Shizhen Zhao, and Xinbing Wang. "**Geminet: Learning the Duality-based Topology-Agnostic Update Operator for Lightweight Traffic Engineering in Changing Topologies.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/liu-ximeng)
+1. Honglin Zhu, Tong Xin, Jingsheng Yan, **Yingming Mao**, Jiaping Cao, Yongguang Lin, Mingkai Dong, Wenxi Zhu, and Haibo Chen. "**Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch.**" *arXiv preprint arXiv:2611.37869*, 2026. [[Link]](https://arxiv.org/abs/2611.37869)
+2. Ximeng Liu, **Yingming Mao**, Zhuoran Liu, Jinhui Ren, Shuyao Qi, Xinchi Han, Siyuan Feng, Peirui Cao, Yatao Li, Shizhen Zhao, and Xinbing Wang. "**AICCL: Pushing the Quality-Scalability-Flexibility Frontier in Collective Communication via Learning.**" *Accepted by NSDI '27*, 2026.
+3. Xinchi Han, Weihao Jiang, **Yingming Mao**, Yike Liu, Zhuoran Liu, Yongxi Lv, Peirui Cao, Zhuotao Liu, Ximeng Liu, Xinbing Wang, Changbo Wu, Zihan Zhu, Dongchao Wu, Jian Yang, Zhanbang Zhang, Yuansen Chen, and Shizhen Zhao. "**Avoid Routing Polarization for OCS-based GPU Clusters.**" *Journal of Optical Communications and Networking*, 2026. [[Preprint]](https://arxiv.org/abs/2603.28168)
+4. **Yingming Mao**, Ximeng Liu, Jingyi Cheng, Xiyuan Liu, Jiashuai Liu, Yike Liu, Zhen Yao, Yuzhou Zhou, Siyuan Feng, Qiaozhu Zhai, and Shizhen Zhao. "**NeuroRisk: Physics-Informed Neural Optimization for Risk-Aware Traffic Engineering.**" *arXiv preprint arXiv:2605.12862*, 2026. [[Link]](https://arxiv.org/abs/2605.12862)
+5. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Zhen Yao, Xia Zhu, and Yuzhou Zhou. "**A Fast Solver-Free Algorithm for Traffic Engineering in Large-Scale Data Center Network.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/mao)
+6. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Xinchi Han, Fafan Li, Shizhen Zhao, Yuzhou Zhou, Zhen Yao, and Xia Zhu. "**ATRO: A Fast Algorithm for Topology Engineering of Reconfigurable Datacenter Networks.**" *Accepted by INFOCOM '26*, 2025. [[Preprint]](https://arxiv.org/abs/2507.13717)
+7. Ximeng Liu, Zhuoran Liu, **Yingming Mao**, Yatao Li, Shizhen Zhao, and Xinbing Wang. "**Geminet: Learning the Duality-based Topology-Agnostic Update Operator for Lightweight Traffic Engineering in Changing Topologies.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/liu-ximeng)
 
 ### Journal Articles (Power Systems)
 

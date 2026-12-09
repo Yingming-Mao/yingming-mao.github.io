@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download public CV (PDF)]({{ base_path }}/files/yingming-mao-cv.pdf)
+
 Education
 ======
 

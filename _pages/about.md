@@ -10,6 +10,8 @@ I am a Ph.D. student at **Xi'an Jiaotong University (XJTU)** and **Shanghai Inno
 
 ## News
 
+* **2026-12** – **Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with O(1) GPU Memory** is available as an **arXiv preprint** (first author). [[arXiv]](https://arxiv.org/abs/2612.24831)
+* **2026-12** – **Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models** is available as an **arXiv preprint** (first author). [[arXiv]](https://arxiv.org/abs/2612.21548)
 * **2026-12-08** – **NeuroRisk: Fast and Flexible Risk-Aware Traffic Engineering via Neural Unrolling** accepted to **IEEE INFOCOM 2027** (main technical program; first author). [[arXiv preprint]](https://arxiv.org/abs/2605.12862)
 * **2026-11-27** – **Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch** is available as an **arXiv preprint**. (Co-author) [[Link]](https://arxiv.org/abs/2611.37869)
 * **2026-08** – **AICCL: Pushing the Quality-Scalability-Flexibility Frontier in Collective Communication via Learning** accepted to **NSDI '27**. Acceptance: 66/355 (18.6%). (Co-author)
@@ -41,6 +43,11 @@ I am a Ph.D. student at **Xi'an Jiaotong University (XJTU)** and **Shanghai Inno
 5. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Zhen Yao, Xia Zhu, and Yuzhou Zhou. "**A Fast Solver-Free Algorithm for Traffic Engineering in Large-Scale Data Center Network.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/mao)
 6. **Yingming Mao**, Qiaozhu Zhai, Ximeng Liu, Xinchi Han, Fafan Li, Shizhen Zhao, Yuzhou Zhou, Zhen Yao, and Xia Zhu. "**ATRO: A Fast Algorithm for Topology Engineering of Reconfigurable Datacenter Networks.**" *Accepted by INFOCOM '26*, 2025. [[Preprint]](https://arxiv.org/abs/2507.13717)
 7. Ximeng Liu, Zhuoran Liu, **Yingming Mao**, Yatao Li, Shizhen Zhao, and Xinbing Wang. "**Geminet: Learning the Duality-based Topology-Agnostic Update Operator for Lightweight Traffic Engineering in Changing Topologies.**" *23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI '26)*, 2026. [[Paper]](https://www.usenix.org/conference/nsdi26/presentation/liu-ximeng)
+
+### Hybrid Language Models (Preprints)
+
+1. **Yingming Mao**, Siyuan Feng. "**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with O(1) GPU Memory.**" *arXiv preprint arXiv:2612.24831*, 2026. [[arXiv]](https://arxiv.org/abs/2612.24831)
+2. **Yingming Mao**, Siyuan Feng. "**Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models.**" *arXiv preprint arXiv:2612.21548*, 2026. [[arXiv]](https://arxiv.org/abs/2612.21548)
 
 ### Journal Articles (Power Systems)
 
